@@ -1,0 +1,17 @@
+{
+  "method": "mfilter",
+  "retain_ratio": 0.9,
+  "source_top_k": 4096,
+  "ransac_thr": 3.0,
+  "num_sequences": 20,
+  "num_pairs": 100,
+  "H-AUC@3": 44.444339911143,
+  "H-AUC@5": 56.94911241531372,
+  "H-AUC@10": 70.97727558612823,
+  "MMA@3": 64.7577452266971,
+  "avg_matches": 1920.12,
+  "avg_inliers": 1293.19,
+  "inlier_ratio": 0.6734943649355248,
+  "avg_match_time_ms": 33.6881612992147,
+  "per_pair_csv": "hpatches_mfilter_per_pair.csv"
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+outputs/
+raw/
+raw_assets/
+weights/
+*.npz
+*.pt
+*.joblib
+*.zip
+*.pdf
+*.pptx
+.DS_Store
